@@ -1,0 +1,1121 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>नव वर्ष 2027 की हार्दिक शुभकामनाएँ</title>
+  <meta name="description" content="अपने नाम के साथ सुनहरा नव वर्ष 2027 शुभकामना कार्ड बनाएँ और सीधे WhatsApp पर अपने परिवार व दोस्तों के साथ खुशियाँ बाँटें।" />
+  <meta property="og:title" content="नव वर्ष 2027 की हार्दिक शुभकामनाएँ" />
+  <meta property="og:description" content="आपके लिए एक ख़ास सुनहरा नव वर्ष 2027 संदेश आया है। लिंक खोलें और अपना नाम जोड़कर अपनों को शुभकामनाएँ भेजें।" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="नव वर्ष 2027" />
+  <meta property="og:locale" content="hi_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="नव वर्ष 2027 की हार्दिक शुभकामनाएँ" />
+  <meta name="twitter:description" content="अपने नाम के साथ खूबसूरत हिंदी नव वर्ष 2027 शुभकामना कार्ड बनाएँ और WhatsApp पर भेजें।" />
+  <meta name="theme-color" content="#070b22" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --night-deep: #070b22;
+      --gold-main: #f4c95d;
+      --ivory: #fbf6ea;
+      --ivory-muted: #d6cee8;
+      --whatsapp: #1da851;
+      --whatsapp-hover: #178c43;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      overflow-x: hidden;
+      background-color: var(--night-deep);
+      color: var(--ivory);
+      font-family: 'Mukta', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 18% 12%, rgba(92, 46, 145, 0.42) 0%, transparent 45%),
+        radial-gradient(circle at 82% 18%, rgba(28, 52, 138, 0.5) 0%, transparent 46%),
+        radial-gradient(circle at 50% 88%, rgba(122, 54, 130, 0.28) 0%, transparent 50%),
+        linear-gradient(165deg, #050818 0%, #0d1136 48%, #1d0e3c 100%);
+    }
+
+    #fx-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    main {
+      width: 100%;
+      max-width: 896px;
+      margin: 0 auto;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 14px;
+    }
+
+    @media (min-width: 640px) {
+      main { padding: 20px; }
+    }
+    @media (min-width: 1024px) {
+      main { padding: 32px 20px; }
+    }
+
+    .sender-banner {
+      display: none;
+      width: 100%;
+      max-width: 672px;
+      margin: 0 0 14px;
+      text-align: center;
+      font-family: 'Tiro Devanagari Hindi', serif;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #fde68a;
+    }
+
+    @media (min-width: 640px) {
+      .sender-banner { font-size: 16px; }
+    }
+
+    .sender-banner.show { display: block; }
+    .sender-banner strong { color: #fff4c2; }
+
+    .layout {
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    @media (min-width: 1024px) {
+      .layout {
+        grid-template-columns: 1.18fr 0.82fr;
+        gap: 20px;
+      }
+    }
+
+    .royal-card {
+      position: relative;
+      border-radius: 16px;
+      padding: 24px 20px;
+      text-align: center;
+      background: linear-gradient(165deg, rgba(18, 22, 62, 0.84) 0%, rgba(28, 15, 58, 0.88) 100%);
+      border: 1px solid rgba(244, 201, 93, 0.34);
+      box-shadow: 0 24px 60px -16px rgba(3, 4, 16, 0.78), inset 0 1px 0 rgba(255, 240, 184, 0.16);
+      backdrop-filter: blur(12px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    @media (min-width: 640px) {
+      .royal-card { padding: 28px; }
+    }
+
+    .corner {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      opacity: 0.65;
+      pointer-events: none;
+    }
+
+    @media (min-width: 640px) {
+      .corner { width: 28px; height: 28px; }
+    }
+
+    .corner.tl { top: 10px; left: 10px; }
+    .corner.tr { top: 10px; right: 10px; transform: scaleX(-1); }
+    .corner.bl { bottom: 10px; left: 10px; transform: scaleY(-1); }
+    .corner.br { bottom: 10px; right: 10px; transform: scale(-1); }
+
+    .kicker {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: #e9d9a4;
+    }
+
+    @media (min-width: 640px) {
+      .kicker { font-size: 14px; }
+    }
+
+    .gold-text {
+      background: linear-gradient(180deg, #fff5cf 0%, #f6cf68 48%, #d49424 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    h1 {
+      margin: 6px 0 0;
+      font-family: 'Tiro Devanagari Hindi', serif;
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    @media (min-width: 640px) {
+      h1 { font-size: 36px; }
+    }
+    @media (min-width: 1024px) {
+      h1 { font-size: 44px; }
+    }
+
+    .gold-divider {
+      height: 1px;
+      width: 75%;
+      margin: 14px auto;
+      background: linear-gradient(90deg, transparent 0%, rgba(244, 201, 93, 0.55) 50%, transparent 100%);
+    }
+
+    .gold-divider.short { width: 66%; }
+
+    .name-block { margin: 10px 0; }
+
+    .recipient-name {
+      margin: 0;
+      font-family: 'Tiro Devanagari Hindi', serif;
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.3;
+      word-break: break-word;
+    }
+
+    @media (min-width: 640px) {
+      .recipient-name { font-size: 36px; }
+    }
+
+    .recipient-subline {
+      margin: 8px auto 0;
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.6;
+      color: var(--ivory);
+      text-wrap: balance;
+    }
+
+    @media (min-width: 640px) {
+      .recipient-subline { font-size: 16px; }
+    }
+
+    .intro-title {
+      margin: 0;
+      font-family: 'Tiro Devanagari Hindi', serif;
+      font-size: 20px;
+      line-height: 1.35;
+      color: #f7d774;
+      text-wrap: balance;
+    }
+
+    @media (min-width: 640px) {
+      .intro-title { font-size: 24px; }
+    }
+
+    .intro-copy {
+      margin: 6px auto 0;
+      max-width: 384px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #dfd8ee;
+      text-wrap: balance;
+    }
+
+    @media (min-width: 640px) {
+      .intro-copy { font-size: 15px; }
+    }
+
+    .poem {
+      margin: 0 auto;
+      max-width: 384px;
+      font-size: 14px;
+      line-height: 1.65;
+      color: #f7f1e1;
+    }
+
+    @media (min-width: 640px) {
+      .poem { font-size: 15px; }
+    }
+
+    .poem p { margin: 2px 0; }
+
+    .diyas {
+      margin-top: 20px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .diyas { gap: 20px; }
+    }
+
+    .diya { width: 48px; height: 44px; user-select: none; }
+    .diya.center { width: 60px; height: 52px; }
+
+    @media (min-width: 640px) {
+      .diya { width: 56px; height: 48px; }
+      .diya.center { width: 64px; height: 56px; }
+    }
+
+    @keyframes nameRevealZoom {
+      0% { opacity: 0; transform: scale(0.72) translateY(10px); filter: blur(4px); }
+      65% { opacity: 1; transform: scale(1.04) translateY(-1px); filter: blur(0); }
+      100% { opacity: 1; transform: scale(1) translateY(0); filter: blur(0); }
+    }
+
+    .animate-name-reveal {
+      animation: nameRevealZoom 780ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes flameFlicker {
+      0%, 100% { transform: scale(1, 1) rotate(-1.5deg); opacity: 0.96; }
+      33% { transform: scale(0.94, 1.07) rotate(1.5deg); opacity: 1; }
+      66% { transform: scale(1.05, 0.95) rotate(-1deg); opacity: 0.92; }
+    }
+
+    @keyframes diyaHaloPulse {
+      0%, 100% { opacity: 0.52; transform: scale(1); }
+      50% { opacity: 0.8; transform: scale(1.1); }
+    }
+
+    .diya-flame {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: flameFlicker 1.9s ease-in-out infinite;
+    }
+
+    .diya-halo {
+      transform-box: fill-box;
+      transform-origin: center center;
+      animation: diyaHaloPulse 2.8s ease-in-out infinite;
+    }
+
+    .side-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .royal-panel {
+      border-radius: 16px;
+      padding: 16px;
+      background: linear-gradient(165deg, rgba(14, 18, 52, 0.76) 0%, rgba(24, 13, 50, 0.82) 100%);
+      border: 1px solid rgba(244, 201, 93, 0.22);
+      backdrop-filter: blur(10px);
+    }
+
+    @media (min-width: 640px) {
+      .royal-panel { padding: 20px; }
+    }
+
+    .royal-panel.grow {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .countdown-title {
+      margin: 0 0 10px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      color: #e9d9a4;
+    }
+
+    @media (min-width: 640px) {
+      .countdown-title { font-size: 14px; }
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+
+    .cd-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      background: rgba(10, 15, 45, 0.8);
+      border: 1px solid rgba(244, 201, 93, 0.25);
+      padding: 8px 4px;
+    }
+
+    .cd-val {
+      font-size: 20px;
+      font-weight: 700;
+      color: #f7d774;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    @media (min-width: 640px) {
+      .cd-val { font-size: 24px; }
+    }
+
+    .cd-lbl {
+      margin-top: 2px;
+      font-size: 11px;
+      color: var(--ivory-muted);
+    }
+
+    @media (min-width: 640px) {
+      .cd-lbl { font-size: 12px; }
+    }
+
+    .celebrate {
+      display: none;
+      text-align: center;
+      padding: 4px 0;
+    }
+
+    .celebrate-title {
+      margin: 0;
+      font-family: 'Tiro Devanagari Hindi', serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    @media (min-width: 640px) {
+      .celebrate-title { font-size: 24px; }
+    }
+
+    .celebrate-sub {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: #f5ecd6;
+    }
+
+    .form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .form-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .form-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #f7d774;
+    }
+
+    @media (min-width: 640px) {
+      .form-label { font-size: 15px; }
+    }
+
+    .char-count {
+      font-size: 11px;
+      color: #cfc6e4;
+      font-variant-numeric: tabular-nums;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      min-height: 44px;
+      border-radius: 12px;
+      border: 1px solid rgba(244, 201, 93, 0.4);
+      background: rgba(8, 13, 41, 0.9);
+      padding: 8px 14px;
+      font-family: 'Mukta', sans-serif;
+      font-size: 14px;
+      color: var(--ivory);
+      outline: none;
+      transition: border-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    @media (min-width: 640px) {
+      input[type="text"] { font-size: 15px; }
+    }
+
+    input[type="text"]::placeholder { color: #9c96b8; }
+
+    input[type="text"]:focus {
+      border-color: #f7d774;
+      box-shadow: 0 0 0 2px rgba(244, 201, 93, 0.35);
+    }
+
+    .error-msg {
+      display: none;
+      margin: 0;
+      font-size: 12px;
+      font-weight: 500;
+      color: #fca5a5;
+    }
+
+    @media (min-width: 640px) {
+      .error-msg { font-size: 14px; }
+    }
+
+    .error-msg.show { display: block; }
+
+    .btn-wa {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 44px;
+      border-radius: 12px;
+      background-color: var(--whatsapp);
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #fff;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 150ms ease, transform 150ms ease;
+    }
+
+    @media (min-width: 640px) {
+      .btn-wa { font-size: 15px; }
+    }
+
+    .btn-wa:hover { background-color: var(--whatsapp-hover); }
+    .btn-wa:focus-visible { outline: 2px solid var(--gold-main); outline-offset: 2px; }
+    .btn-wa:active { transform: scale(0.99); }
+
+    .btn-wa svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 640px) {
+      .btn-wa svg { width: 18px; height: 18px; }
+    }
+
+    .hint {
+      margin: 0;
+      text-align: center;
+      font-size: 11px;
+      color: #cfc6e4;
+      text-wrap: balance;
+    }
+
+    @media (min-width: 640px) {
+      .hint { font-size: 12px; }
+    }
+
+    footer {
+      padding: 4px 16px 16px;
+      text-align: center;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 11px;
+      color: #c7bee0;
+    }
+
+    @media (min-width: 640px) {
+      footer p { font-size: 12px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-name-reveal,
+      .diya-flame,
+      .diya-halo {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <div class="page">
+    <main>
+      <p id="sender-banner" class="sender-banner" role="status" aria-live="polite">
+        <strong id="sender-banner-name"></strong> ने आपको शुभकामना भेजी है
+      </p>
+
+      <div class="layout">
+        <section class="royal-card" aria-label="नव वर्ष 2027 शुभकामना कार्ड">
+          <svg class="corner tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M2 24V8C2 4.686 4.686 2 8 2H24" stroke="#f4c95d" stroke-width="1.5"/>
+            <path d="M8 18V11C8 9.343 9.343 8 11 8H18" stroke="#f4c95d" stroke-opacity="0.65" stroke-width="1"/>
+            <circle cx="8" cy="8" r="2" fill="#f7d774"/>
+          </svg>
+          <svg class="corner tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M2 24V8C2 4.686 4.686 2 8 2H24" stroke="#f4c95d" stroke-width="1.5"/>
+            <path d="M8 18V11C8 9.343 9.343 8 11 8H18" stroke="#f4c95d" stroke-opacity="0.65" stroke-width="1"/>
+            <circle cx="8" cy="8" r="2" fill="#f7d774"/>
+          </svg>
+          <svg class="corner bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M2 24V8C2 4.686 4.686 2 8 2H24" stroke="#f4c95d" stroke-width="1.5"/>
+            <path d="M8 18V11C8 9.343 9.343 8 11 8H18" stroke="#f4c95d" stroke-opacity="0.65" stroke-width="1"/>
+            <circle cx="8" cy="8" r="2" fill="#f7d774"/>
+          </svg>
+          <svg class="corner br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M2 24V8C2 4.686 4.686 2 8 2H24" stroke="#f4c95d" stroke-width="1.5"/>
+            <path d="M8 18V11C8 9.343 9.343 8 11 8H18" stroke="#f4c95d" stroke-opacity="0.65" stroke-width="1"/>
+            <circle cx="8" cy="8" r="2" fill="#f7d774"/>
+          </svg>
+
+          <div>
+            <p class="kicker">नव वर्ष 2027 की हार्दिक शुभकामनाएँ</p>
+            <h1 class="gold-text">नया साल मुबारक हो</h1>
+
+            <div class="gold-divider"></div>
+
+            <div id="personalized-block" class="name-block" style="display:none;">
+              <p id="display-name" class="recipient-name gold-text"></p>
+              <p class="recipient-subline">की तरफ़ से आपको और आपके परिवार को नव वर्ष 2027 की हार्दिक शुभकामनाएँ</p>
+            </div>
+
+            <div id="intro-block" class="name-block">
+              <p class="intro-title">शुभकामना कार्ड बनाएँ</p>
+              <p class="intro-copy">अपना नाम लिखें और सीधे WhatsApp पर अपनों को सुनहरा नव वर्ष संदेश भेजें।</p>
+            </div>
+
+            <div class="gold-divider short"></div>
+
+            <blockquote class="poem">
+              <p>बीते बरस की मीठी यादें संग लिए,</p>
+              <p>नई उम्मीदों का सुनहरा दीप जलाएँ।</p>
+              <p>सुख, शांति, समृद्धि और उत्तम स्वास्थ्य,</p>
+              <p>हर दिन आपके आँगन में खुशियाँ बरसाएँ।</p>
+            </blockquote>
+          </div>
+
+          <div class="diyas" aria-hidden="true">
+            <svg class="diya" viewBox="0 0 80 72" fill="none">
+              <defs>
+                <radialGradient id="halo-1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 26) scale(22)">
+                  <stop stop-color="#fde68a" stop-opacity="0.65"/>
+                  <stop offset="0.55" stop-color="#f59e0b" stop-opacity="0.24"/>
+                  <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="flame-1" x1="40" y1="8" x2="40" y2="42" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#fef08a"/>
+                  <stop offset="0.55" stop-color="#fb923c"/>
+                  <stop offset="1" stop-color="#ea580c"/>
+                </linearGradient>
+                <linearGradient id="bowl-1" x1="12" y1="40" x2="68" y2="63" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#d97706"/>
+                  <stop offset="0.45" stop-color="#b45309"/>
+                  <stop offset="1" stop-color="#78350f"/>
+                </linearGradient>
+              </defs>
+              <circle class="diya-halo" cx="40" cy="26" r="22" fill="url(#halo-1)"/>
+              <path class="diya-flame" d="M40 8C45 18 51 23 51 31C51 37.5 46 42 40 42C34 42 29 37.5 29 31C29 23 35 18 40 8Z" fill="url(#flame-1)"/>
+              <path class="diya-flame" d="M40 18C43 24 46 27.5 46 32C46 35.8 43.3 38.5 40 38.5C36.7 38.5 34 35.8 34 32C34 27.5 37 24 40 18Z" fill="#fff8d6"/>
+              <path d="M12 43C16 41 28 40 40 40C52 40 64 41 68 43C64 56 54 63 40 63C26 63 16 56 12 43Z" fill="url(#bowl-1)" stroke="#f7d774" stroke-width="1.4"/>
+              <ellipse cx="40" cy="42.5" rx="26" ry="4.5" fill="#7c2d12" stroke="#f4c95d" stroke-width="1"/>
+              <ellipse cx="40" cy="42.8" rx="18" ry="2.2" fill="#d97706" fill-opacity="0.6"/>
+              <ellipse cx="40" cy="63" rx="13" ry="3.2" fill="#78350f" stroke="#e5b13a" stroke-width="0.9"/>
+            </svg>
+
+            <svg class="diya center" viewBox="0 0 80 72" fill="none">
+              <defs>
+                <radialGradient id="halo-2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 26) scale(22)">
+                  <stop stop-color="#fde68a" stop-opacity="0.65"/>
+                  <stop offset="0.55" stop-color="#f59e0b" stop-opacity="0.24"/>
+                  <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="flame-2" x1="40" y1="8" x2="40" y2="42" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#fef08a"/>
+                  <stop offset="0.55" stop-color="#fb923c"/>
+                  <stop offset="1" stop-color="#ea580c"/>
+                </linearGradient>
+                <linearGradient id="bowl-2" x1="12" y1="40" x2="68" y2="63" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#d97706"/>
+                  <stop offset="0.45" stop-color="#b45309"/>
+                  <stop offset="1" stop-color="#78350f"/>
+                </linearGradient>
+              </defs>
+              <circle class="diya-halo" cx="40" cy="26" r="22" fill="url(#halo-2)" style="animation-delay:450ms"/>
+              <path class="diya-flame" d="M40 8C45 18 51 23 51 31C51 37.5 46 42 40 42C34 42 29 37.5 29 31C29 23 35 18 40 8Z" fill="url(#flame-2)" style="animation-delay:450ms"/>
+              <path class="diya-flame" d="M40 18C43 24 46 27.5 46 32C46 35.8 43.3 38.5 40 38.5C36.7 38.5 34 35.8 34 32C34 27.5 37 24 40 18Z" fill="#fff8d6" style="animation-delay:450ms"/>
+              <path d="M12 43C16 41 28 40 40 40C52 40 64 41 68 43C64 56 54 63 40 63C26 63 16 56 12 43Z" fill="url(#bowl-2)" stroke="#f7d774" stroke-width="1.4"/>
+              <ellipse cx="40" cy="42.5" rx="26" ry="4.5" fill="#7c2d12" stroke="#f4c95d" stroke-width="1"/>
+              <ellipse cx="40" cy="42.8" rx="18" ry="2.2" fill="#d97706" fill-opacity="0.6"/>
+              <ellipse cx="40" cy="63" rx="13" ry="3.2" fill="#78350f" stroke="#e5b13a" stroke-width="0.9"/>
+            </svg>
+
+            <svg class="diya" viewBox="0 0 80 72" fill="none">
+              <defs>
+                <radialGradient id="halo-3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(40 26) scale(22)">
+                  <stop stop-color="#fde68a" stop-opacity="0.65"/>
+                  <stop offset="0.55" stop-color="#f59e0b" stop-opacity="0.24"/>
+                  <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="flame-3" x1="40" y1="8" x2="40" y2="42" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#fef08a"/>
+                  <stop offset="0.55" stop-color="#fb923c"/>
+                  <stop offset="1" stop-color="#ea580c"/>
+                </linearGradient>
+                <linearGradient id="bowl-3" x1="12" y1="40" x2="68" y2="63" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#d97706"/>
+                  <stop offset="0.45" stop-color="#b45309"/>
+                  <stop offset="1" stop-color="#78350f"/>
+                </linearGradient>
+              </defs>
+              <circle class="diya-halo" cx="40" cy="26" r="22" fill="url(#halo-3)" style="animation-delay:900ms"/>
+              <path class="diya-flame" d="M40 8C45 18 51 23 51 31C51 37.5 46 42 40 42C34 42 29 37.5 29 31C29 23 35 18 40 8Z" fill="url(#flame-3)" style="animation-delay:900ms"/>
+              <path class="diya-flame" d="M40 18C43 24 46 27.5 46 32C46 35.8 43.3 38.5 40 38.5C36.7 38.5 34 35.8 34 32C34 27.5 37 24 40 18Z" fill="#fff8d6" style="animation-delay:900ms"/>
+              <path d="M12 43C16 41 28 40 40 40C52 40 64 41 68 43C64 56 54 63 40 63C26 63 16 56 12 43Z" fill="url(#bowl-3)" stroke="#f7d774" stroke-width="1.4"/>
+              <ellipse cx="40" cy="42.5" rx="26" ry="4.5" fill="#7c2d12" stroke="#f4c95d" stroke-width="1"/>
+              <ellipse cx="40" cy="42.8" rx="18" ry="2.2" fill="#d97706" fill-opacity="0.6"/>
+              <ellipse cx="40" cy="63" rx="13" ry="3.2" fill="#78350f" stroke="#e5b13a" stroke-width="0.9"/>
+            </svg>
+          </div>
+        </section>
+
+        <div class="side-col">
+          <section class="royal-panel" aria-label="नव वर्ष काउंटडाउन">
+            <div aria-label="1 जनवरी 2027 तक का समय">
+              <p id="countdown-title" class="countdown-title">1 जनवरी 2027 आने में शेष समय</p>
+              <div id="cd-grid" class="countdown-grid">
+                <div class="cd-box"><span class="cd-val" id="cd-days">00</span><span class="cd-lbl">दिन</span></div>
+                <div class="cd-box"><span class="cd-val" id="cd-hours">00</span><span class="cd-lbl">घंटे</span></div>
+                <div class="cd-box"><span class="cd-val" id="cd-mins">00</span><span class="cd-lbl">मिनट</span></div>
+                <div class="cd-box"><span class="cd-val" id="cd-secs">00</span><span class="cd-lbl">सेकंड</span></div>
+              </div>
+              <div id="cd-celebrate" class="celebrate" role="status" aria-live="polite">
+                <p class="celebrate-title gold-text">नव वर्ष 2027 का स्वागत है!</p>
+                <p class="celebrate-sub">नया साल आपके जीवन में नई रोशनी और खुशियाँ लेकर आए।</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="royal-panel grow" aria-label="अपना नाम लिखें और WhatsApp पर भेजें">
+            <form id="wish-form" class="form" novalidate>
+              <div class="form-head">
+                <label id="form-label" class="form-label" for="sender-name">अपना नाम लिखें</label>
+                <span id="char-count" class="char-count">0/30</span>
+              </div>
+
+              <input
+                id="sender-name"
+                name="senderName"
+                type="text"
+                maxlength="30"
+                placeholder="अपना नाम लिखें"
+                autocomplete="name"
+                aria-invalid="false"
+              />
+
+              <p id="sender-name-error" class="error-msg" role="alert">कृपया पहले अपना नाम लिखें।</p>
+
+              <a
+                id="whatsapp-share-link"
+                class="btn-wa"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+                </svg>
+                <span>WhatsApp पर भेजें</span>
+              </a>
+
+              <p class="hint">यह लिंक खोलने पर प्राप्तकर्ता को आपका नाम दिखाई देगा।</p>
+            </form>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>आकाश पर कहीं भी स्पर्श करें और नई आतिशबाज़ी देखें · शुभ नव वर्ष 2027</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const MAX_NAME_LENGTH = 30;
+      const NEW_YEAR_2027 = new Date(2027, 0, 1, 0, 0, 0, 0).getTime();
+
+      const senderBanner = document.getElementById('sender-banner');
+      const senderBannerName = document.getElementById('sender-banner-name');
+      const personalizedBlock = document.getElementById('personalized-block');
+      const introBlock = document.getElementById('intro-block');
+      const displayName = document.getElementById('display-name');
+      const formLabel = document.getElementById('form-label');
+      const form = document.getElementById('wish-form');
+      const input = document.getElementById('sender-name');
+      const charCount = document.getElementById('char-count');
+      const errorMsg = document.getElementById('sender-name-error');
+      const waLink = document.getElementById('whatsapp-share-link');
+
+      function sanitizeName(raw) {
+        const collapsed = String(raw || '').replace(/\s+/g, ' ').trim();
+        return Array.from(collapsed).slice(0, MAX_NAME_LENGTH).join('');
+      }
+
+      function buildShareUrl(name) {
+        const cleanBase = (window.location.origin + window.location.pathname).split('?')[0].split('#')[0];
+        return name ? cleanBase + '?name=' + encodeURIComponent(name) : cleanBase;
+      }
+
+      function buildWhatsAppUrl(name) {
+        const shareUrl = buildShareUrl(name);
+        const message =
+          name +
+          ' की तरफ़ से आपको और आपके परिवार को नव वर्ष 2027 की हार्दिक शुभकामनाएँ!\n' +
+          'अपना नाम जोड़कर यह कार्ड देखने और भेजने के लिए नीचे दिए लिंक पर क्लिक करें:\n' +
+          shareUrl;
+        return 'https://wa.me/?text=' + encodeURIComponent(message);
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const incomingSender = sanitizeName(params.get('name'));
+
+      function renderState(typedRaw, animate) {
+        const cleanedInput = sanitizeName(typedRaw);
+        const activeName = cleanedInput || incomingSender;
+
+        if (incomingSender && cleanedInput.length === 0) {
+          senderBannerName.textContent = incomingSender;
+          senderBanner.classList.add('show');
+        } else {
+          senderBanner.classList.remove('show');
+        }
+
+        formLabel.textContent = incomingSender ? 'अपने नाम से आगे भेजें' : 'अपना नाम लिखें';
+
+        if (activeName) {
+          const prev = displayName.textContent;
+          displayName.textContent = activeName;
+          personalizedBlock.style.display = 'block';
+          introBlock.style.display = 'none';
+          if (animate && prev !== activeName) {
+            personalizedBlock.classList.remove('animate-name-reveal');
+            void personalizedBlock.offsetWidth;
+            personalizedBlock.classList.add('animate-name-reveal');
+          }
+          waLink.setAttribute('href', buildWhatsAppUrl(activeName));
+          document.title = activeName + ' की तरफ़ से नव वर्ष 2027 की हार्दिक शुभकामनाएँ';
+        } else {
+          displayName.textContent = '';
+          personalizedBlock.style.display = 'none';
+          introBlock.style.display = 'block';
+          waLink.setAttribute('href', '#');
+          document.title = 'नव वर्ष 2027 की हार्दिक शुभकामनाएँ';
+        }
+      }
+
+      renderState('', Boolean(incomingSender));
+
+      input.addEventListener('input', function () {
+        const clamped = Array.from(input.value).slice(0, MAX_NAME_LENGTH).join('');
+        if (input.value !== clamped) input.value = clamped;
+        charCount.textContent = Array.from(clamped).length + '/' + MAX_NAME_LENGTH;
+
+        const cleaned = sanitizeName(clamped);
+        if (cleaned.length > 0) {
+          errorMsg.classList.remove('show');
+          input.setAttribute('aria-invalid', 'false');
+        }
+
+        renderState(clamped, true);
+
+        const targetName = cleaned || incomingSender;
+        try {
+          const nextUrl = targetName
+            ? window.location.pathname + '?name=' + encodeURIComponent(targetName)
+            : window.location.pathname;
+          window.history.replaceState(null, '', nextUrl);
+        } catch (e) {}
+      });
+
+      function validateBeforeShare(event) {
+        const cleaned = sanitizeName(input.value || incomingSender);
+        if (!cleaned) {
+          event.preventDefault();
+          errorMsg.classList.add('show');
+          input.setAttribute('aria-invalid', 'true');
+          input.focus();
+          return false;
+        }
+        errorMsg.classList.remove('show');
+        input.setAttribute('aria-invalid', 'false');
+        return true;
+      }
+
+      waLink.addEventListener('click', validateBeforeShare);
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        if (validateBeforeShare(event)) {
+          waLink.click();
+        }
+      });
+
+      // Countdown to 1 January 2027
+      const cdTitle = document.getElementById('countdown-title');
+      const cdGrid = document.getElementById('cd-grid');
+      const cdCelebrate = document.getElementById('cd-celebrate');
+      const elD = document.getElementById('cd-days');
+      const elH = document.getElementById('cd-hours');
+      const elM = document.getElementById('cd-mins');
+      const elS = document.getElementById('cd-secs');
+
+      function padTwo(val) {
+        return String(Math.max(0, Math.floor(val))).padStart(2, '0');
+      }
+
+      function updateCountdown() {
+        const diff = NEW_YEAR_2027 - Date.now();
+        if (diff <= 0) {
+          cdTitle.style.display = 'none';
+          cdGrid.style.display = 'none';
+          cdCelebrate.style.display = 'block';
+          return;
+        }
+        const totalSeconds = Math.floor(diff / 1000);
+        elD.textContent = padTwo(totalSeconds / 86400);
+        elH.textContent = padTwo((totalSeconds % 86400) / 3600);
+        elM.textContent = padTwo((totalSeconds % 3600) / 60);
+        elS.textContent = padTwo(totalSeconds % 60);
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // Animated Fireworks, Stars & Falling Confetti
+      const canvas = document.getElementById('fx-canvas');
+      const ctx = canvas.getContext('2d');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const FIREWORK_COLORS = ['#f8d87a', '#ffad52', '#ffeab0', '#f472b6', '#a78bfa', '#60a5fa'];
+      const CONFETTI_COLORS = ['#f6cf68', '#d49424', '#fff0b8', '#e879a8', '#c4b5fd'];
+
+      let width = window.innerWidth;
+      let height = window.innerHeight;
+
+      function resize() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        canvas.style.width = width + 'px';
+        canvas.style.height = height + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      const stars = Array.from({ length: width < 640 ? 42 : 85 }, function () {
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height * 0.85,
+          radius: 0.7 + Math.random() * 1.4,
+          phase: Math.random() * Math.PI * 2,
+          speed: 0.6 + Math.random() * 1.4,
+        };
+      });
+
+      const confetti = Array.from({ length: width < 640 ? 22 : 42 }, function () {
+        return {
+          x: Math.random() * width,
+          y: Math.random() * height,
+          w: 4 + Math.random() * 5,
+          h: 2.5 + Math.random() * 3.5,
+          vy: 0.45 + Math.random() * 0.85,
+          vx: (Math.random() - 0.5) * 0.45,
+          angle: Math.random() * Math.PI * 2,
+          spin: (Math.random() - 0.5) * 0.05,
+          color: CONFETTI_COLORS[Math.floor(Math.random() * CONFETTI_COLORS.length)],
+          alpha: 0.45 + Math.random() * 0.4,
+        };
+      });
+
+      const rockets = [];
+      const particles = [];
+
+      function spawnBurst(cx, cy, color) {
+        const count = width < 640 ? 32 : 52;
+        for (let i = 0; i < count; i++) {
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.14;
+          const speed = 1.4 + Math.random() * 3.4;
+          particles.push({
+            x: cx,
+            y: cy,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            life: 0,
+            maxLife: 58 + Math.random() * 32,
+            color: color,
+            radius: 1.6 + Math.random() * 1.8,
+          });
+        }
+      }
+
+      function pickFireworkX() {
+        if (width >= 1024) {
+          return Math.random() < 0.5
+            ? width * (0.05 + Math.random() * 0.15)
+            : width * (0.8 + Math.random() * 0.15);
+        }
+        return width * (0.12 + Math.random() * 0.76);
+      }
+
+      function launchRocket() {
+        rockets.push({
+          x: pickFireworkX(),
+          y: height + 10,
+          vy: -(5.8 + Math.random() * 2.6),
+          targetY: height * (0.12 + Math.random() * 0.34),
+          color: FIREWORK_COLORS[Math.floor(Math.random() * FIREWORK_COLORS.length)],
+        });
+      }
+
+      if (!reducedMotion) {
+        spawnBurst(width >= 1024 ? width * 0.11 : width * 0.2, height * 0.2, '#f8d87a');
+        spawnBurst(width >= 1024 ? width * 0.89 : width * 0.82, height * 0.24, '#f472b6');
+        spawnBurst(width >= 1024 ? width * 0.13 : width * 0.5, height * 0.62, '#a78bfa');
+      }
+
+      window.addEventListener('pointerdown', function (event) {
+        if (reducedMotion || (event.target && event.target.closest('button, a, input, label, form'))) {
+          return;
+        }
+        spawnBurst(
+          event.clientX,
+          event.clientY,
+          FIREWORK_COLORS[Math.floor(Math.random() * FIREWORK_COLORS.length)]
+        );
+      });
+
+      let lastTime = 0;
+      let launchCooldown = 450;
+
+      function render(time) {
+        const delta = lastTime ? Math.min(time - lastTime, 50) : 16;
+        lastTime = time;
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < stars.length; i++) {
+          const s = stars[i];
+          const twinkle = reducedMotion
+            ? 0.6
+            : 0.3 + 0.6 * (0.5 + 0.5 * Math.sin(time * 0.0018 * s.speed + s.phase));
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.radius, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255, 244, 204, ' + twinkle.toFixed(3) + ')';
+          ctx.fill();
+        }
+
+        if (!reducedMotion) {
+          launchCooldown -= delta;
+          if (launchCooldown <= 0 && rockets.length < 3) {
+            launchRocket();
+            launchCooldown = 950 + Math.random() * 1100;
+          }
+
+          for (let i = rockets.length - 1; i >= 0; i--) {
+            const r = rockets[i];
+            r.y += r.vy * (delta / 16);
+            ctx.beginPath();
+            ctx.arc(r.x, r.y, 2.3, 0, Math.PI * 2);
+            ctx.fillStyle = r.color;
+            ctx.fill();
+            if (r.y <= r.targetY) {
+              spawnBurst(r.x, r.y, r.color);
+              rockets.splice(i, 1);
+            }
+          }
+
+          for (let i = particles.length - 1; i >= 0; i--) {
+            const p = particles[i];
+            const step = delta / 16;
+            p.life += step;
+            if (p.life >= p.maxLife) {
+              particles.splice(i, 1);
+              continue;
+            }
+            const prevX = p.x;
+            const prevY = p.y;
+            p.x += p.vx * step;
+            p.y += p.vy * step;
+            p.vy += 0.036 * step;
+            p.vx *= 0.985;
+            const alpha = Math.max(0, 1 - p.life / p.maxLife);
+
+            ctx.globalAlpha = alpha * 0.55;
+            ctx.strokeStyle = p.color;
+            ctx.lineWidth = p.radius * 0.7;
+            ctx.beginPath();
+            ctx.moveTo(prevX, prevY);
+            ctx.lineTo(p.x, p.y);
+            ctx.stroke();
+
+            ctx.globalAlpha = alpha;
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, p.radius * (0.45 + 0.55 * alpha), 0, Math.PI * 2);
+            ctx.fillStyle = p.color;
+            ctx.fill();
+            ctx.globalAlpha = 1;
+          }
+
+          for (let i = 0; i < confetti.length; i++) {
+            const c = confetti[i];
+            const step = delta / 16;
+            c.y += c.vy * step;
+            c.x += (c.vx + Math.sin(time * 0.001 + i) * 0.25) * step;
+            c.angle += c.spin * step;
+            if (c.y > height + 12) { c.y = -12; c.x = Math.random() * width; }
+            if (c.x < -12) c.x = width + 12;
+            if (c.x > width + 12) c.x = -12;
+
+            ctx.save();
+            ctx.translate(c.x, c.y);
+            ctx.rotate(c.angle);
+            ctx.globalAlpha = c.alpha;
+            ctx.fillStyle = c.color;
+            ctx.fillRect(-c.w / 2, -c.h / 2, c.w, c.h);
+            ctx.restore();
+          }
+        }
+
+        requestAnimationFrame(render);
+      }
+
+      requestAnimationFrame(render);
+    })();
+  </script>
+</body>
+</html>
